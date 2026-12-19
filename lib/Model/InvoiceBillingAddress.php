@@ -288,6 +288,30 @@ class InvoiceBillingAddress implements ArrayAccess
     }
 
     /**
+     * Get address
+     *
+     * @return string
+     */
+    public function getAddress()
+    {
+        return $this->container['address'] ?? null;
+    }
+
+    /**
+     * Set address
+     *
+     * @param string $address
+     *
+     * @return $this
+     */
+    public function setAddress($address)
+    {
+        $this->container['address'] = $address;
+
+        return $this;
+    }
+
+    /**
      * Get address1
      *
      * @return string
